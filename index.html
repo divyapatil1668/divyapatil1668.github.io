@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divya Somesh Patil | Portfolio</title>
+<meta name="claude:search" content="A personal portfolio page for Divya Somesh Patil, a first-year engineering student interested in Python and web development. It has an introduction, interests and contact details, in a blue and yellow design.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8ff;--ink:#14213d;--blue:#2b59c3;--yellow:#ffd43b;--card:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1830;--ink:#eaf0ff;--blue:#8fb0ff;--card:#19254a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1830;--ink:#eaf0ff;--blue:#8fb0ff;--card:#19254a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px}
+nav{display:flex;gap:20px;justify-content:flex-end}
+a{color:var(--blue)}
+h1{font-size:clamp(3rem,13vw,6rem);line-height:.95;margin:48px 0 16px;font-weight:800}
+h2{margin:56px 0 12px;font-size:1.8rem}
+pre{background:#14213d;color:#eaf0ff;padding:20px;border-radius:12px;border-left:8px solid var(--yellow);overflow-x:auto;font:.9rem/1.7 "JetBrains Mono",monospace}
+ul{list-style:none;padding:0;display:grid;gap:12px}
+li{background:var(--card);padding:16px 20px;border-radius:8px}
+button{font:inherit;font-weight:600;background:var(--yellow);color:#14213d;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+footer{margin-top:56px;font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+<h1>Divya Somesh Patil</h1>
+<p>First-year engineering student, learning to build things for the web.</p>
+<pre>class Student:
+    name = "Divya Somesh Patil"
+    age = 18
+    year = "1st year engineering"
+    learning = ["Python", "Web development"]</pre>
+
+<h2 id="about">About me</h2>
+<p>I’m 18 and in my first year of engineering. I enjoy learning how programming works, starting with Python, and I want to explore more languages. Web development is what interests me most.</p>
+
+<h2 id="interests">My interests</h2>
+<ul>
+<li><strong>Python programming.</strong> Learning the basics and practising with small programs.</li>
+<li><strong>Web development.</strong> Creating websites like this one.</li>
+<li><strong>Other programming languages.</strong> Curious to try new ones and compare how they work.</li>
+</ul>
+
+<h2 id="contact">Contact me</h2>
+<p><a href="mailto:divyapatil1668@gmail.com">divyapatil1668@gmail.com</a></p>
+<button id="copy">Copy email</button>
+<footer>© 2026 Divya Somesh Patil</footer>
+</main>
+<script>
+const b=document.getElementById('copy');
+b.onclick=()=>navigator.clipboard.writeText('divyapatil1668@gmail.com')
+.then(()=>b.textContent='Email copied')
+.catch(()=>b.textContent='Press and hold the email to copy');
+</script>
+</body>
+</html>
